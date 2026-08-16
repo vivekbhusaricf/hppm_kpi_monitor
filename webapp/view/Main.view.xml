@@ -30,7 +30,8 @@
                 <!-- Smart Filter Bar Item Details-->
                 <smartfilterbar:SmartFilterBar id="idSmartFilterBarItemDetails" 
                     entitySet="ZC_HPPM_ITEM_M"
-                    useToolbar="false"
+                    useToolbar="true"
+                    
                     persistencyKey="ItemDetailsFilter" visible="{globalHPPM>/itemDetailsFilter}"/>
                 
                 <!-- Smart Filter Bar Pallet Details-->
